@@ -1,4 +1,3 @@
-# Database
 ## Firebase
 Description
 Connecting with PI

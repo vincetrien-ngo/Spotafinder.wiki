@@ -1,1 +1,1 @@
-David - Khai
+Written by: David Rodriguez, and Khai Pham

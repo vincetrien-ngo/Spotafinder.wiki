@@ -12,6 +12,8 @@ It also provides authentication. Users will be able to create passwords, use pho
 
 Firebase authentication also takes care of security aspect with regards to authentication like account recovery.
 
+As for our project we will allow users to create an account using an email and password, google account, and lastly a guest account for any visitors that may come onto campus to look for a free area.
+
 ### How will this connect with front end?
 Connecting with mobile app, 
 ### How will this connect with hardware (Rasberry Pi)?

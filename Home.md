@@ -1,6 +1,5 @@
 Welcome to the Spotafinder wiki!
 
-https://www.lucidchart.com/invitations/accept/d5ceee1d-04a7-44ef-91e0-b5f56da6d817
 
 # Spotafinder
 

@@ -19,4 +19,4 @@ We will create an active firebase project and connect it via Android and iOS in 
 ### How will this connect with hardware (Raspberry Pi)?
 In order for the user to know of the most up to date information we will need to communicate data from the Pi to the firebase. The firebase will then work with the front end to output data in a simpler form for the user to read.
 
-To setup the communication line between the Pi and database we will be using...
+To setup the communication line between the Pi and database we will be using a python library. It will take the ____ that the Pi picks up and process that data on the device before sending it to the database.

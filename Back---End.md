@@ -11,3 +11,5 @@ Scapy is a python library that allows for the sniffing, sending, dissecting, and
 Aircrack-ng is a suite of tools to asses WiFi network security. It has three main areas of focus, monitoring, attacking, and testing. In this case, we will be focusing on the monitoring portion.
 
 The wifi library within python can be used to scan for networks that are available in the air. This can be used to find the Service Set Identifiers(SSID) in the area the Pi's are going to be placed in order to see how many SSIDs there are.
+
+Clients are identifiable by monitoring the network. Each client is identifiable by its BSSID. By counting the BSSID's we will be able to see how many clients there are on the network.

@@ -9,6 +9,6 @@ Team members: Vince Trien Ngo, Khai Pham, Brian Cardwell, David Rodriguez, Israe
 
 # Background
 
-The purpose of the project is to solve the problem of student on campus needing to search endlessly for a space to study, and sometimes a non-crowded place to study.
+The purpose of the project is to solve the problem of students searching endlessly for a quiet space to study on campus.  It also gives students a resource to find study groups if they prefer to group study.
 
-This issue can be solved by developing a mobile app that can readily available to all student that report to them what study room/library sections are not congested. By setting up Raspberry Pi Zero Ws to sniff for Wifi signals within a defined radius the level of congestion can be measured. This data can then be sent to a firebase data base to record and then a mobile developed using react native can interact with that data and display it to a user.
+This issue can be solved by developing a mobile app that will give a real-time report of congestion levels in a particular study room/library section. This is accomplished by using Raspberry Pi's to sniff for Wifi signals within a defined radius and use that information to approximate the number of people in the radius. This data will then be sent to a firebase database to update the real-time data and a react native mobile front-end display the information to the user.

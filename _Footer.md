@@ -1,8 +1,8 @@
 # Spotafinder - Front End
+For the Front End, we will be using React Native to create UI interface and using Firebase for the Google authentication login. 
 ## Tool
 * React Native
 * Firebase
-For the Front End, we will be using React Native to create UI interface and using Firebase for the Google authentication login. 
 ## Language
 * Javascript
 * JSX

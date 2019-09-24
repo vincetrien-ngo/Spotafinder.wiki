@@ -17,9 +17,7 @@ The Functional Requirements are as follows:
 
 **ID: FR1**
 TITLE: Download Mobile App
-
 DESC: Users will download the free Mobile App through an App Store.
-
 RAT: In order for a user to download the mobile application. 
 DEP: None
 

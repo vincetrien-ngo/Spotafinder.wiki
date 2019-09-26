@@ -1,1 +1,1 @@
-# Spota Finder - Footer
+# Spotafinder - Footer

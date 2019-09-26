@@ -1,6 +1,6 @@
 Written by: David Rodriguez, and Khai Pham
 ## Tools:
-* React Native
+* React Native - Jhsdas
 * Firebase
 
 ## Language:

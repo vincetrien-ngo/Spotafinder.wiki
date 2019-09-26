@@ -1,4 +1,4 @@
-Written by: Vince, and Brian
+Written by: Vince Trien Ngo, and Brian Cardwell.
 
 The main purpose of the back-end is to sniff Wifi signals of mobile devices, normalize the number of signals detected, and send that information to the database.  Normalizing is required because some users may have multiple Wifi enabled devices and some may have no device; although the latter is less likely.  Each Raspberry Pi has a unique ID and the number of devices can be associated with a particular Pi and sent to database.  With this information we can determine a low traffic area for studying or associate a particular area with a study group.  The technologies and libraries we will implement are below:
 

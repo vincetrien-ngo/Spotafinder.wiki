@@ -7,6 +7,6 @@ Written by: David Rodriguez, and Khai Pham
 * Javascript
 
 ## Feature
-* # ID: FR1
+* ### ID: FR1
 Title: User Sign Up
 

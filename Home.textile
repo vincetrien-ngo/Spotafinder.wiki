@@ -1,13 +1,13 @@
 Welcome to the Spotafinder wiki!
 
 
-# Spotafinder
+**Spotafinder**
 
 Group Project for CSCI 150, Dr. Alex Liu @ California State University, Fresno
 
 Team members: Vince Trien Ngo, Khai Pham, Brian Cardwell, David Rodriguez, Israel
 
-# Background
+**Background**
 
 The purpose of the project is to solve the problem of students searching endlessly for a quiet space to study on campus.  It also gives students a resource to find study groups if they prefer to group study.
 

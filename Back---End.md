@@ -14,4 +14,4 @@ Aircrack-ng is a suite of tools to asses WiFi network security. It has three mai
 
 The wifi library within python can be used to scan for networks that are available in the air. This can be used to find the Service Set Identifiers(SSID) in the area the Pi's are going to be placed in order to see how many SSIDs there are.
 
-Clients are identifiable by monitoring the network. Each client is identifiable by its BSSID. By counting the BSSID's we will be able to see how many clients there are on the network.
+Clients are identifiable by monitoring the network. Each client is identifiable by its BSSID. By looking at how many stations (clients) are associated with a Fresno State Network BSSID we can see how many users are in an area.

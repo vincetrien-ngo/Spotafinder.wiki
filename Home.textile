@@ -52,43 +52,58 @@ RAT: To show the user which areas are congested.
 DEP: FR3
 
 **ID: FR7**
-TITLE: Create Study Group
-DESC: A user can create a study group if they are in a certain area and want other user to join them in studying a particular subject.
-RAT: For a user to find other users who want to group study.
-DEP: FR3
+TITLE: Database to front-end
+DESC: A Firebase Database to update congestion levels in real-time.
+RAT: To store data of user congestion and study groups.
+DEP: FR11
 
 **ID: FR8**
-TITLE: Find Study Group
-DESC: A user can search for a study group of a particular subject.  If any active groups are created it will show their location.
-RAT: For a user to find other users who want to group study.
-DEP: FR3
-
-**ID: FR9**
-TITLE: Database
-DESC: A Firebase Database to update congestion levels and group study areas in real-time.
-RAT: To store data of user congestion and study groups.
-DEP: FR13
-
-**ID: FR10**
 TITLE: Detect Wifi Signal 
 DESC: Wifi card with monitor mode will detect wifi signals and program will read from the Wifi card.
 RAT: To determine number devices in an certain area.
 DEP: None
 
-**ID: FR11**
+**ID: FR9**
 TITLE: Differentiate Devices
 DESC: Determine the MAC address of each device to count the number of users.
 RAT: To determine number devices in an certain area.
-DEP: FR10
+DEP: FR8
 
-**ID: FR12**
+**ID: FR10**
 TITLE: Normalize Number of Devices
 DESC: Use normalizing algorithm to account for users who may have more or less than one device.
 RAT: To determine number devices in an certain area.
-DEP: FR11
+DEP: FR9
 
-**ID: FR13**
+**ID: FR11**
 TITLE: Send Data to Database
 DESC: Send the normalized congestion count to the database to update mobile app.
 RAT: To update the congestion of a certain area.
-DEP: FR12
+DEP: FR10
+
+
+The Non-Functional Requirements are as follows:
+
+**ID: NFR1**
+TITLE: Security
+DESC: User privacy from sniffing Wifi signal includes device MAC address.
+RAT: To protect user information.
+DEP: None
+
+**ID: NFR2**
+TITLE: Reliability
+DESC: Raspberry Pi's and Wifi monitor cards are inexpensive devices that might have issues over time.
+RAT: To keep App functional at all times.
+DEP: None
+
+**ID: NFR3**
+TITLE: Data Integrity
+DESC: Level of congestion needs to be accurate for users to continue using the App.
+RAT: Accuracy of the App is needed or users will not rely on it.
+DEP: None
+
+**ID: NFR4**
+TITLE: Capacity
+DESC: CSV files are stored locally on the Pi's and continuously grow in size.
+RAT: Might run out of storage and also slows down parsing throughput.
+DEP: None

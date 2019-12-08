@@ -13,7 +13,7 @@ The purpose of the project is to solve the problem of students searching endless
 
 This issue can be solved by developing a mobile app that will give a real-time report of congestion levels in a particular study room/library section. This is accomplished by using Raspberry Pi's to sniff for Wifi signals within a defined radius and use that information to approximate the number of people in the radius. This data will then be sent to a firebase database to update the real-time data and a react native mobile front-end display the information to the user.
 
-The Functional Requirements are as follows:
+**The Functional Requirements are as follows:**
 
 **ID: FR1**
 TITLE: Download Mobile App
@@ -82,7 +82,7 @@ RAT: To update the congestion of a certain area.
 DEP: FR10
 
 
-The Non-Functional Requirements are as follows:
+**The Non-Functional Requirements are as follows:**
 
 **ID: NFR1**
 TITLE: Security

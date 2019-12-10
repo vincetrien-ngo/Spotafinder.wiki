@@ -85,8 +85,8 @@ DEP: FR10
 **The Non-Functional Requirements are as follows:**
 
 **ID: NFR1**
-TITLE: Security
-DESC: User privacy from sniffing Wifi signal includes device MAC address.
+TITLE: Security/Privacy
+DESC: User privacy from sniffing Wifi signal includes device MAC address.  Also username and password being stored in Firebase.
 RAT: To protect user information.
 DEP: None
 
@@ -106,4 +106,16 @@ DEP: None
 TITLE: Capacity
 DESC: CSV files are stored locally on the Pi's and continuously grow in size.
 RAT: Might run out of storage and also slows down parsing throughput.
+DEP: None
+
+**ID: NFR5**
+TITLE: Manageability
+DESC: Raspberry Pi devices may require periodic maintenance or updates.
+RAT: Need a administrator to monitor the devices.
+DEP: None
+
+**ID: NFR6**
+TITLE: Scaleability
+DESC: A lot of Raspberry Pi devices be required to cover all buildings on campus and potentially additional campuses.
+RAT: App needs to scale the entire campus to be successful.
 DEP: None

@@ -1,1 +1,1 @@
-Wireframe made using Adobe XD
+Wireframe made using Adobe XD![Spotafinder WF](https://go.gale.com/ps/i.do?p=AONE&sw=w&u=csufresno&v=2.1&it=r&id=GALE%7CA370322166&sid=classroomWidget&asid=b286875c)

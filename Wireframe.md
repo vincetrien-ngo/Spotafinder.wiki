@@ -1,1 +1,1 @@
-[[https://imgur.com/a/C4MSVmD]]
+[[images/WireFrame - Spotafinder.png]]

@@ -1,1 +1,1 @@
-![alt text](file:///Users/weeabo/Downloads/Spotafinder%20WireFrame.png)
+[[https://imgur.com/a/C4MSVmD]]
